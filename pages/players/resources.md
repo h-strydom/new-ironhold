@@ -17,4 +17,4 @@ Never created a Dungeons and Dragons character before?
 
 If you don't want to fill in a character sheet by hand you are welcome to join the [DnD Beyond Campaign](https://www.dndbeyond.com/campaigns/join/78973332182392809).
 
-For sources enable: 5.5
+For sources enable: 5.5e Core Rules,
