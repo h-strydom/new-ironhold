@@ -24,7 +24,7 @@ visibility: hidden
 :::
 
 :::cell{align="center" valign="middle"}
-Yellow
+Yellow Fellows
 :::
 
 :::cell{align="center" valign="middle"}
