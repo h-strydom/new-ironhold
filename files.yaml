@@ -37,3 +37,4 @@
 - { blob: "blob:sha256-da93e6aec40077c974312575dfdd6349d11383ee968fa412d866731cfa40006d", name: "forest-crystal-toadstool-plain.png", added: "2026-11-28T23:46:05Z", folder: "specimens" }
 - { blob: "blob:sha256-a99addcb83871a458d7f5f34626f8bdbdf967d6818047c9dd70e54e5311f121f", name: "forest-blood-honeycomb-backdrop.png", added: "2026-11-28T23:46:06Z", folder: "specimens" }
 - { blob: "blob:sha256-fcc1f4aa8ccbfbe925d41a8018c801d29e635446ed6327fa8b5a7f09a4aa613d", name: "forest-blood-honeycomb-plain.png", added: "2026-11-28T23:46:07Z", folder: "specimens" }
+- { blob: "blob:sha256-5f664c80dd4050905e56b54b7c9a8b96212d244a8887f87c1a7b8875e6abcfee", name: "forest-brown-shaggy-scalycap-plain.png", added: "2026-11-28T23:51:27Z", folder: "specimens" }
