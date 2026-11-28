@@ -6,5 +6,6 @@ order: 50
 ---
 
 :::info
-Never created a Dungeons and Dragons character before?
+Never created a Dungeons and Dragons character before?\
+/em
 :::
