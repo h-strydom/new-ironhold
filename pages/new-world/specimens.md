@@ -11,6 +11,9 @@ visibility: hidden
 :::
 
 :::cell
+:::
+
+:::cell
 ![](blob:sha256-a6036b16a10d60f52a56285948f73fcdb9b78f34e64e2a1881d91b00fe5dfec2)
 :::
 
@@ -22,6 +25,9 @@ visibility: hidden
 ::::row
 :::cell{align="center" valign="middle"}
 Solar Mushroom
+:::
+
+:::cell
 :::
 
 :::cell{align="center" valign="middle"}
@@ -37,6 +43,9 @@ Shit's Shroom
 :::cell{align="center" valign="middle"}
 :::
 
+:::cell
+:::
+
 :::cell{align="center" valign="middle"}
 :::
 
@@ -49,6 +58,9 @@ Shit's Shroom
 ![](blob:sha256-6bad37d8786a90b6369e9049afa571b2b15189f10a427fddee960460e5d1027d)
 :::
 
+:::cell
+:::
+
 :::cell{align="center" valign="middle"}
 :::
 
@@ -58,6 +70,9 @@ Shit's Shroom
 
 ::::row
 :::cell{align="center" valign="middle"}
+:::
+
+:::cell
 :::
 
 :::cell{align="center" valign="middle"}
