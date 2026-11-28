@@ -24,6 +24,7 @@ visibility: hidden
 :::
 
 :::cell{align="center" valign="middle"}
+Y
 :::
 
 :::cell{align="center" valign="middle"}
