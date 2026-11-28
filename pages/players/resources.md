@@ -15,4 +15,4 @@ Never created a Dungeons and Dragons character before?
 
 :file[5.5e_character_sheet.pdf]{src="blob:sha256-f223ca7bf03bcb4062ed1487816c1c1fd8b8d51d49011bfd02d63cad75f54454"}
 
-If you don't want to
+If you don't want to fill in a
