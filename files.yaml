@@ -25,3 +25,4 @@
 - { blob: "blob:sha256-713ea003887ed730e764856ba68d13c7c0c64cddcebd93305f9ddf0724a36318", name: "forest-hazelnuts-plain.png", added: "2026-11-28T23:45:55Z", folder: "specimens" }
 - { blob: "blob:sha256-995414e5f92fd90ef748e5a3cdd00de43cc9b3dd0f88ed0129ecdda57a99eda6", name: "forest-lattice-stinkhorn-backdrop.png", added: "2026-11-28T23:45:56Z", folder: "specimens" }
 - { blob: "blob:sha256-4c13fb7d85b9c970d68080c5b37502f6ab1e485b1f45bbc6606b7fcbab529514", name: "forest-lattice-stinkhorn-plain.png", added: "2026-11-28T23:45:56Z", folder: "specimens" }
+- { blob: "blob:sha256-db32a144c91a08649145c1259e19a25e46838c6bdf297688eb7038f0f8bb2228", name: "forest-oyster-cluster-backdrop.png", added: "2026-11-28T23:45:57Z", folder: "specimens" }
