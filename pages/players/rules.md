@@ -25,10 +25,10 @@ A party that keeps good notes will find things a careless one walks straight pas
 
 ## [[Quests]]
 
-Work somebody is willing to pay for, posted at the Pioneer's tent. You are never required to take it. Taking work from the Pioneer or from either trading company does not bind you to whoever posted it, and you can move between them from one session to the next.
+Work somebody is willing to pay for, posted at the Pioneers' tent. You are never required to take it. Taking work from the Pioneers or from either trading company does not bind you to whoever posted it, and you can move between them from one session to the next.
 
 ## If your character dies
 
 - A new character starts a step below the party's current highest level.
-- They arrive with the next monthly ship, which lands in the first five days of the month.
+- They arrive with the next monthly ship, which sails in [[Solenne|Solenne's]] week and lands between the 10st and the 30th of the following month.
 - They are equipped as the first wave was: free gear, rations, the [[Currency|Gilda]] stipend and a 150 GP-equivalent equipment budget.
