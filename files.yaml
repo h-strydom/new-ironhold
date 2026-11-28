@@ -29,3 +29,4 @@
 - { blob: "blob:sha256-f2833dfb61679e7aa49bf94b96ad2ace3d1c10d3269ccc2e1f8513491bd3c8b6", name: "forest-oyster-cluster-plain.png", added: "2026-11-28T23:45:58Z", folder: "specimens" }
 - { blob: "blob:sha256-ff2ea81d9cc0c02e644d93228c50907b79b00f78c600b4ed4f5a764e5cff6200", name: "forest-sweetgum-ball-backdrop.png", added: "2026-11-28T23:45:59Z", folder: "specimens" }
 - { blob: "blob:sha256-984aab85215f05826d0b6edc979807efebb1a20010bfe071df17d85e7c6c67f2", name: "forest-sweetgum-ball-plain.png", added: "2026-11-28T23:46:00Z", folder: "specimens" }
+- { blob: "blob:sha256-9b13c50ee2418fda8f6330c33d971489f5af01b4a1366ed5c9028d776a5c9680", name: "rocky-rhodochrosite-backdrop.png", added: "2026-11-28T23:46:01Z", folder: "specimens" }
