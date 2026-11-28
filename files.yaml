@@ -35,3 +35,4 @@
 - { blob: "blob:sha256-839cd35e4482c960f50313f2ee2d723d560aea1a92c6a54fddb1883dd1ee6ca0", name: "rocky-vanadinite-plain.png", added: "2026-11-28T23:46:03Z", folder: "specimens" }
 - { blob: "blob:sha256-5c6aed33b6904ec6c69c786d8dda8188f022bd36dc391fedb88d05b3fb07c4fa", name: "forest-crystal-toadstool-backdrop.png", added: "2026-11-28T23:46:04Z", folder: "specimens" }
 - { blob: "blob:sha256-da93e6aec40077c974312575dfdd6349d11383ee968fa412d866731cfa40006d", name: "forest-crystal-toadstool-plain.png", added: "2026-11-28T23:46:05Z", folder: "specimens" }
+- { blob: "blob:sha256-a99addcb83871a458d7f5f34626f8bdbdf967d6818047c9dd70e54e5311f121f", name: "forest-blood-honeycomb-backdrop.png", added: "2026-11-28T23:46:06Z", folder: "specimens" }
