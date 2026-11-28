@@ -28,6 +28,7 @@ Yellow Fellows
 :::
 
 :::cell{align="center" valign="middle"}
+Shit's Shroom
 :::
 ::::
 :::::
