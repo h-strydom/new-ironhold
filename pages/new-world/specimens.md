@@ -11,7 +11,6 @@ visibility: hidden
 :::
 
 :::cell
-/im
 :::
 
 :::cell
