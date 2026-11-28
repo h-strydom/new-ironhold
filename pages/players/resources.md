@@ -6,5 +6,5 @@ order: 50
 ---
 
 :::info
-Never created a Dungeons and Dragons
+Never created a Dungeons and Dragons character before?
 :::
