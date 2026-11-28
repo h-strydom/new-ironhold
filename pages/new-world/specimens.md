@@ -25,7 +25,7 @@ Solar Mushroom
 :::
 
 :::cell{align="center" valign="middle"}
-Yellow Fellow
+Yellow Fell
 :::
 
 :::cell{align="center" valign="middle"}
