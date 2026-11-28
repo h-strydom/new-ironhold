@@ -38,6 +38,6 @@
 - { blob: "blob:sha256-a99addcb83871a458d7f5f34626f8bdbdf967d6818047c9dd70e54e5311f121f", name: "forest-blood-honeycomb-backdrop.png", added: "2026-11-28T23:46:06Z", folder: "specimens" }
 - { blob: "blob:sha256-fcc1f4aa8ccbfbe925d41a8018c801d29e635446ed6327fa8b5a7f09a4aa613d", name: "forest-blood-honeycomb-plain.png", added: "2026-11-28T23:46:07Z", folder: "specimens" }
 - { blob: "blob:sha256-5f664c80dd4050905e56b54b7c9a8b96212d244a8887f87c1a7b8875e6abcfee", name: "forest-brown-shaggy-scalycap-plain.png", added: "2026-11-28T23:51:27Z", folder: "specimens" }
-- { blob: "blob:sha256-7e3f9c96073c4f4608fbe220aa83ac656f3529b018f35ced2d342146209840b1", name: "specimen-bismuth-shell-engraved-vivid-plain.png", added: "2026-11-28T23:51:28Z", folder: "specimens" }
+- { blob: "blob:sha256-7e3f9c96073c4f4608fbe220aa83ac656f3529b018f35ced2d342146209840b1", name: "rocky-bismuth-shell-plain.png", added: "2026-11-28T23:51:28Z", folder: "specimens", was: ["specimen-bismuth-shell-engraved-vivid-plain.png"] }
 - { blob: "blob:sha256-48c5e5b5c2f3c6af4643fddbe1b2ff28ffabca34b4e5e63682af3cbcfc9b09d3", name: "yellow-berserker-plain.png", added: "2026-11-28T23:51:30Z", folder: "specimens" }
 - { blob: "blob:sha256-3935cc89d841c6d5815aa4b0109ff9ec44eb821015821c3cb6c5b783ddc317d0", name: "yellow-chanterelle-backdrop.png", added: "2026-11-28T23:51:31Z", folder: "specimens", was: ["yellow-chanterelle-plain.png"] }
