@@ -46,6 +46,7 @@ Shit's Shroom
 
 ::::row
 :::cell{align="center" valign="middle"}
+![](blob:sha256-6bad37d8786a90b6369e9049afa571b2b15189f10a427fddee960460e5d1027d)
 :::
 
 :::cell{align="center" valign="middle"}
