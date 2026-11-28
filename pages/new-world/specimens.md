@@ -32,4 +32,15 @@ Yellow Fellows
 Shit's Shroom
 :::
 ::::
+
+::::row
+:::cell{align="center" valign="middle"}
+:::
+
+:::cell{align="center" valign="middle"}
+:::
+
+:::cell{align="center" valign="middle"}
+:::
+::::
 :::::
