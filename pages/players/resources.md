@@ -7,6 +7,4 @@ order: 50
 
 :::info
 Never created a Dungeons and Dragons character before?
-
-::youtube[D\&D Character Creation Guide (5.5E)]{id="GXwYXyKwaDo" poster="blob:sha256-353e8aac9553ccac748c39231ac1229709211d6d5914420a69da1776b0740e3d"}
 :::
