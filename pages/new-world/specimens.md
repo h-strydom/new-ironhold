@@ -21,6 +21,7 @@ visibility: hidden
 
 ::::row
 :::cell{align="center" valign="middle"}
+Solar Mushroom
 :::
 
 :::cell{align="center" valign="middle"}
