@@ -20,3 +20,4 @@
 - { blob: "blob:sha256-940f09ec4326090a0414c618b3e923f92d6452c6109cdf2b7a6ca09eece0b81d", name: "forest-beefsteak-fungus-backdrop.png", added: "2026-11-28T23:45:50Z", folder: "specimens" }
 - { blob: "blob:sha256-cc53e46319bd349a7a6b4777b4ceffa9260ddde3b5b4f8f06944338cca44b3aa", name: "forest-beefsteak-fungus-plain.png", added: "2026-11-28T23:45:51Z", folder: "specimens" }
 - { blob: "blob:sha256-fae859614ab408808d2042d47f31661192934e8f08ccfa3063944c46be7965d4", name: "forest-brown-honey-fungus-backdrop.png", added: "2026-11-28T23:45:52Z", folder: "specimens" }
+- { blob: "blob:sha256-3cedb12adefc920b0549afdd2a459504183975a5b08ac67e0ae7f240d0ff1099", name: "forest-brown-honey-fungus-plain.png", added: "2026-11-28T23:45:53Z", folder: "specimens" }
