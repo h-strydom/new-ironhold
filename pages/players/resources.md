@@ -6,5 +6,5 @@ order: 50
 ---
 
 :::info
-Never created a
+Never created a Dungeons and Dragons
 :::
