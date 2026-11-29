@@ -51,3 +51,4 @@
 - { blob: "blob:sha256-df5bb512bd85f62a76a0707babea2b04ada22eaa15e5b952345767339d4b66a7", name: "forest-hydnellum-peckii-n1-plate.png", added: "2026-11-29T16:00:23Z", folder: "specimens" }
 - { blob: "blob:sha256-4379604669c4529d599c6edd6a20712470edb5ec579f46ed9f7908ff0a0a643d", name: "forest-hydnellum-peckii-n1-photo.jpg", added: "2026-11-29T16:00:24Z", folder: "specimens" }
 - { blob: "blob:sha256-e82e2603285bf099aa3305365bfd05d34f25f70bd3b407d01bf39ccad2c3d391", name: "forest-helvella-crispa-0-plate.png", added: "2026-11-29T16:00:25Z", folder: "specimens" }
+- { blob: "blob:sha256-4f52d8765547c00ab842396109f82f22a8796fbe624bebf624a610af20013389", name: "forest-helvella-crispa-0-photo.jpg", added: "2026-11-29T16:00:26Z", folder: "specimens" }
