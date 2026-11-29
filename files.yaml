@@ -66,5 +66,5 @@
 - { blob: "blob:sha256-9d72e1f994c447ae7fe588acfe3d3671af5af4fac1803468821a380e4fecab5c", name: "desert-aloe-polyphylla-4-photo.jpg", added: "2026-11-29T16:00:37Z", folder: "specimens" }
 - { blob: "blob:sha256-131f350e13c1f124c6b5d4d52a6437cce15fac190049b8306af6b27811edcaf8", name: "forest-laccaria-amethystina-n1-plate.png", added: "2026-11-29T16:00:38Z", folder: "specimens" }
 - { blob: "blob:sha256-0911beb73173a9b072a07b3d67afb21056a712c9c029e1370170c468568e5da9", name: "forest-laccaria-amethystina-n1-photo.jpg", added: "2026-11-29T16:00:39Z", folder: "specimens" }
-- { blob: "blob:sha256-1e2d3f0f157a70aa3c4e5e0632847df22fe76e7cd51a0631de6437bc9c29d124", name: "forest-laccaria-amethystina-1-plate.png", added: "2026-11-29T16:00:40Z", folder: "specimens" }
+- { blob: "blob:sha256-1e2d3f0f157a70aa3c4e5e0632847df22fe76e7cd51a0631de6437bc9c29d124", name: "forest-laccaria-amethystina-1-backdrop.png", added: "2026-11-29T16:00:40Z", folder: "specimens", was: ["forest-laccaria-amethystina-1-plate.png"] }
 - { blob: "blob:sha256-cbee99cb38c87a0ae342d44a00c076bf1a33a9f378d8ba4aab10154adcbfb237", name: "forest-laccaria-amethystina-1-photo.jpg", added: "2026-11-29T16:00:41Z", folder: "specimens" }
