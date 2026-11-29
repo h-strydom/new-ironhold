@@ -62,3 +62,4 @@
 - { blob: "blob:sha256-8b0e18acfabdafba7b9f496466190458462fb166b7812d27ff7c9b498c6d5e41", name: "garden-cirsium-vulgare-0-photo.jpg", added: "2026-11-29T16:00:34Z", folder: "specimens" }
 - { blob: "blob:sha256-ff64fde162b17f23c59ce2ec7c51dfe4917a983866a90f8128cab7f04cc1be9a", name: "forest-calocera-viscosa-n0-plate.png", added: "2026-11-29T16:00:34Z", folder: "specimens" }
 - { blob: "blob:sha256-c87df2b87b14ca319c2dedd307a7c5062a61b87bec064aad0ef70908f3a4a0c0", name: "forest-calocera-viscosa-n0-photo.jpg", added: "2026-11-29T16:00:35Z", folder: "specimens" }
+- { blob: "blob:sha256-3536f830000e9e064c33e419018e51771c7185ad4c41a2184762e064d504e1f1", name: "desert-aloe-polyphylla-4-plate.png", added: "2026-11-29T16:00:36Z", folder: "specimens" }
