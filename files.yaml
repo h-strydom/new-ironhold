@@ -42,3 +42,4 @@
 - { blob: "blob:sha256-48c5e5b5c2f3c6af4643fddbe1b2ff28ffabca34b4e5e63682af3cbcfc9b09d3", name: "forest-yellow-berserker-plain.png", added: "2026-11-28T23:51:30Z", folder: "specimens", was: ["yellow-berserker-plain.png"] }
 - { blob: "blob:sha256-3935cc89d841c6d5815aa4b0109ff9ec44eb821015821c3cb6c5b783ddc317d0", name: "forest-yellow-chanterelle-plain.png", added: "2026-11-28T23:51:31Z", folder: "specimens", was: ["yellow-chanterelle-plain.png","yellow-chanterelle-backdrop.png"] }
 - { folder: "specimens/collections" }
+- { blob: "blob:sha256-d5fc3cb1ca11922fced3e5cf5b2cb9af165bc51b9172ac41375c9547131c9e8f", name: "collection-mixed-mushrooms-plain.png", added: "2026-11-29T00:26:02Z", folder: "specimens/collections" }
