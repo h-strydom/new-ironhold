@@ -52,7 +52,7 @@
 - { blob: "blob:sha256-4379604669c4529d599c6edd6a20712470edb5ec579f46ed9f7908ff0a0a643d", name: "forest-hydnellum-peckii-n1-photo.jpg", added: "2026-11-29T16:00:24Z", folder: "specimens" }
 - { blob: "blob:sha256-e82e2603285bf099aa3305365bfd05d34f25f70bd3b407d01bf39ccad2c3d391", name: "forest-helvella-crispa-0-plate.png", added: "2026-11-29T16:00:25Z", folder: "specimens" }
 - { blob: "blob:sha256-4f52d8765547c00ab842396109f82f22a8796fbe624bebf624a610af20013389", name: "forest-helvella-crispa-0-photo.jpg", added: "2026-11-29T16:00:26Z", folder: "specimens" }
-- { blob: "blob:sha256-18213605f9198bb65f38fa5c7183e96e716f1d30f52ce71dbe23da5d2a2a9798", name: "cave-fat-prism-crystal-plate.png", added: "2026-11-29T16:00:27Z", folder: "specimens" }
+- { blob: "blob:sha256-18213605f9198bb65f38fa5c7183e96e716f1d30f52ce71dbe23da5d2a2a9798", name: "cave-fat-prism-crystal-backdrop.png", added: "2026-11-29T16:00:27Z", folder: "specimens", was: ["cave-fat-prism-crystal-plate.png"] }
 - { blob: "blob:sha256-c784be1d8fa9a7d08494535c32cb32fbb6c244740ed341a1b946dfd2ff38f3a7", name: "cave-fat-prism-crystal-photo.jpg", added: "2026-11-29T16:00:28Z", folder: "specimens" }
 - { blob: "blob:sha256-583332a32aefe1e776c1f3893a16beeef5edf5f609620b9e8aa7a425849687c2", name: "desert-dioscorea-elephantipes-5-backdrop.png", added: "2026-11-29T16:00:29Z", folder: "specimens", was: ["desert-dioscorea-elephantipes-5-plate.png"] }
 - { blob: "blob:sha256-47626e76ab80f5c82565cbffc1d1bc301ba6f35779e73a752ae1b4e9a35ab77d", name: "desert-dioscorea-elephantipes-5-photo.jpg", added: "2026-11-29T16:00:30Z", folder: "specimens" }
