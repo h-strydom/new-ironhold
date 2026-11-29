@@ -57,3 +57,4 @@
 - { blob: "blob:sha256-583332a32aefe1e776c1f3893a16beeef5edf5f609620b9e8aa7a425849687c2", name: "desert-dioscorea-elephantipes-5-plate.png", added: "2026-11-29T16:00:29Z", folder: "specimens" }
 - { blob: "blob:sha256-47626e76ab80f5c82565cbffc1d1bc301ba6f35779e73a752ae1b4e9a35ab77d", name: "desert-dioscorea-elephantipes-5-photo.jpg", added: "2026-11-29T16:00:30Z", folder: "specimens" }
 - { blob: "blob:sha256-5c814ff9dc3631c0fe06fe78359854b9526254c83c20ce97fc6440c9a173fc02", name: "garden-cobaea-scandens-3-plate.png", added: "2026-11-29T16:00:31Z", folder: "specimens" }
+- { blob: "blob:sha256-611e9c80e35d5403d02d714a3f58e74a314a5c9aff6dfdc56e467f7c8e8cdac7", name: "garden-cobaea-scandens-3-photo.jpg", added: "2026-11-29T16:00:32Z", folder: "specimens" }
