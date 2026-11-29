@@ -49,3 +49,4 @@
 - { blob: "blob:sha256-911093b60372249795eecb205de6e0e2448c9d75870b136a8086f53ddd1aedcd", name: "collection-mixed-berries-plain.png", added: "2026-11-29T00:26:08Z", folder: "specimens/collections" }
 - { blob: "blob:sha256-10e0d1784ada5547d01da091dc89275ccf06b9831a970a4e26b5c2a016e8ae0c", name: "collection-mixed-berries-backdrop.png", added: "2026-11-29T00:26:09Z", folder: "specimens/collections" }
 - { blob: "blob:sha256-df5bb512bd85f62a76a0707babea2b04ada22eaa15e5b952345767339d4b66a7", name: "forest-hydnellum-peckii-n1-plate.png", added: "2026-11-29T16:00:23Z", folder: "specimens" }
+- { blob: "blob:sha256-4379604669c4529d599c6edd6a20712470edb5ec579f46ed9f7908ff0a0a643d", name: "forest-hydnellum-peckii-n1-photo.jpg", added: "2026-11-29T16:00:24Z", folder: "specimens" }
