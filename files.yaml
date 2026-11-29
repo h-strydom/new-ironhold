@@ -45,3 +45,4 @@
 - { blob: "blob:sha256-d5fc3cb1ca11922fced3e5cf5b2cb9af165bc51b9172ac41375c9547131c9e8f", name: "collection-mixed-mushrooms-plain.png", added: "2026-11-29T00:26:02Z", folder: "specimens/collections" }
 - { blob: "blob:sha256-7119ef421b29622b6dc98991340db8409a0b4410f81fcec1d9ff099867e7ecc0", name: "collection-mixed-mushrooms-backdrop.png", added: "2026-11-29T00:26:03Z", folder: "specimens/collections" }
 - { blob: "blob:sha256-46cd1a26c96cbe77900e861e3500564277e5f39e9c1f14ddf07c736547aadae8", name: "collection-bismuth-seashells-plain.png", added: "2026-11-29T00:26:05Z", folder: "specimens/collections" }
+- { blob: "blob:sha256-b82c8d216d0cd47236f7d18415ddd518cc936471f69d8bd30b9954dced61d19d", name: "collection-bismuth-seashells-backdrop.png", added: "2026-11-29T00:26:06Z", folder: "specimens/collections" }
