@@ -9,7 +9,7 @@ The Continental Assembly was formalised by the [[Ashvale|Treaty of Ashvale]], si
 
 ## Representation
 
-Every country holds one seat whatever its size, so a citizen of a small country carries far more of the continent's voice than a citizen of a large one. That is deliberate: a country that swallows its neighbours loses a seat for every one it absorbs. No country has found a way around this yet, and many have tried.
+Every country holds one seat whatever its size, so a citizen of a small country carries far more of the continent's voice than a citizen of a large one. That is deliberate. A seat belongs to a country, not to its land, so a conqueror never inherits the seat of a country it swallows: that seat simply ends. If one country took two of its neighbours, the assembly would shrink from seven seats to five, and the conqueror would still hold a single one. It would speak for three countries' worth of land and people with a fifth of the vote, where those three had held three sevenths between them. Conquest buys territory, never votes. No country has found a way around this yet, and many have tried.
 
 ## How a delegate is chosen
 
