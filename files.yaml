@@ -82,3 +82,4 @@
 - { blob: "blob:sha256-308a357de11a86169e600cf27193b930f2faac94f924971bb5fbe40971b46af1", name: "cave-wulfenite-red-cloud-backdrop.png", added: "2026-12-03T11:08:45Z", folder: "specimens" }
 - { blob: "blob:sha256-1c33808bf7184e3c1ce842d3395691c1b2e0e7524474658d1302e4d7c7a29aa7", name: "alfirin-photo.webp", added: "2026-12-03T11:13:47Z", folder: "specimens" }
 - { blob: "blob:sha256-c360ba25211a70233ca498f59409f2c2cd9e9a803d9413047c62327877129339", name: "alfirin-credit.txt", added: "2026-12-03T11:13:48Z", folder: "specimens" }
+- { blob: "blob:sha256-ad625cd4f7e44578fcf0e84be850267d6677ed3f6b006315cd66b4707e860c9c", name: "alfirin-backdrop.png", added: "2026-12-03T11:13:49Z", folder: "specimens" }
