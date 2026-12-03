@@ -3,6 +3,11 @@ id: 01M854YXXQQ3DRDXF197QY51SE
 title: Celestial Bodies
 visibility: public
 order: 30
+aliases:
+  - Three Sisters
+  - The Three Sisters
+  - Moons
+  - The Sisters
 ---
 
 Three moons hang over the world, and everyone here calls them the Three Sisters. Nearly everything about how time is measured traces back to them: the length of a month, the days ships are willing to sail, the nights honest folk bolt their doors.
