@@ -3,8 +3,13 @@ id: 01M851B2014FEX211XQ40XWTDJ
 title: PCs
 visibility: hidden
 order: 50
+aliases:
+  - Party
+  - Player characters
+  - The party
 ---
 
+page: PCs (dms/pcs)  draft: aliases  hash: 7301caed70edbb47c7c3dbd9acd02607a4531ff0
 :::::table{columns}
 ::::row
 :::cell{header}
@@ -57,6 +62,24 @@ Human
 
 :::cell
 Fighter
+:::
+::::
+
+::::row
+:::cell
+Francois Viviers
+:::
+
+:::cell
+[[Silas Vey]]
+:::
+
+:::cell
+
+:::
+
+:::cell
+
 :::
 ::::
 

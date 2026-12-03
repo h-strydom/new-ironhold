@@ -2,6 +2,9 @@
 id: 01M853MVD379TMRPMHNTN5DHQW
 title: Othamar
 visibility: public
+aliases:
+  - Othamar's yard
+  - The yard
 ---
 
 [[Organisations|Othamar's]] yard sells weapons and tools, limited to what its engineers have finished. [[Garrick Thane]] is usually found there and haggles over nothing but the work.

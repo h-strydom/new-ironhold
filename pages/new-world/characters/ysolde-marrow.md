@@ -3,6 +3,9 @@ id: 01M850XGQX41YXSM6SAK7SEHTK
 title: Ysolde Marrow
 visibility: public
 order: 80
+aliases:
+  - Ysolde
+  - Marrow
 ---
 
 Ysolde Marrow speaks for [[id:01M854JEW07BXK36ETZRPMBTCF|Threnval]] in [[New Ironhold]], and is precise in a way that reads as expensive.

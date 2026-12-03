@@ -3,6 +3,8 @@ id: 01M858MF0W13YY77FKTZGWV9MB
 title: The Bridge
 visibility: hidden
 order: 50
+aliases:
+  - Bridge
 ---
 
 **What you do:** Real construction labour: winching, cabling, cutting and laying the road bed. Skilled work, not shovel work.

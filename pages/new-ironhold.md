@@ -3,6 +3,8 @@ id: 01M81845RHS2Y1HFSEEXDDK68K
 title: New Ironhold
 visibility: public
 order: 10
+aliases:
+  - Ironhold
 ---
 
 The crossing took eleven weeks. You remember the storm that nearly took the main-mast, the week the water ration was cut twice, and the morning someone on watch swore they saw lights under the waves that weren't fish. None of that matters now. You're standing on a dock twelve winters old, in a town that has held since the first expedition made the crossing. You're the thirteenth. New Ironhold is what the twelve before you left behind.

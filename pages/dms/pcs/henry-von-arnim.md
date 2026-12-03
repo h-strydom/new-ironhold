@@ -2,6 +2,11 @@
 id: 01M8E6AKECC83SQ6Z7CFX9QCQF
 title: Henry von Arnim
 visibility: hidden
+aliases:
+  - Henry
+  - von Arnim
+  - Francois Combrinck
+  - Francois
 ---
 
 Ardessan

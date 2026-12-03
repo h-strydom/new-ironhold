@@ -2,6 +2,10 @@
 id: 01M8550NJGAHMB4SVK3MRKD2TW
 title: Solenne
 visibility: public
+aliases:
+  - The Sovereign
+  - The First Sister
+  - The Bright Shift
 ---
 
 The Sovereign. The First Sister. Eldest of the three, and the steadiest thing in the sky.

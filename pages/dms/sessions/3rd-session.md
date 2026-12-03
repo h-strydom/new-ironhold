@@ -3,6 +3,9 @@ id: 01M8F5EX8TV4S22H5N566QYNH5
 title: 3rd Session
 visibility: hidden
 order: 10
+aliases:
+  - Session 3
+  - "Session #3"
 ---
 
 ## #3 2026-11-18

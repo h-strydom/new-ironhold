@@ -3,6 +3,8 @@ id: 01M8510CRHVHTAA2YV5WCB38CR
 title: Liora Aldwick
 visibility: public
 order: 60
+aliases:
+  - Liora
 ---
 
 Liora Aldwick runs [[The Last Berth]] with [[Dorne Aldwick]] and does the talking for both of them. Most of what [[New Ironhold]] knows about itself passes through her.

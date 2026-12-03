@@ -3,6 +3,8 @@ id: 01M87BCR6H2JEWG4KHKTNGENJV
 title: Cassivere
 visibility: hidden
 order: 20
+aliases:
+  - Cassiveri
 ---
 
 An oligarchy: the nobility choose who represents them. The most polarising state in [[Old World]] politics, not for its politics but for what it does to the people born into service under it.

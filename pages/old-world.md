@@ -3,6 +3,9 @@ id: 01M854QS9FASWBSD3XKX651ZKY
 title: Old World
 visibility: public
 order: 40
+aliases:
+  - The mainland
+  - Mainland
 ---
 
 Eleven weeks of open water away, and it has almost no say in what happens here.
