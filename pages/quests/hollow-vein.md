@@ -3,6 +3,9 @@ id: 01M857W77R0CDJC775VVHZ064J
 title: Hollow Vein
 visibility: public
 order: 30
+aliases:
+  - The mine
+  - Mine
 ---
 
 **Posted by:** [[id:01M854GJFBAES917146Q2016YD|Othamar]]\
