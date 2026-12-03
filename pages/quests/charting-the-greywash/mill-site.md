@@ -2,6 +2,8 @@
 id: 01M857SMQYJRRSAKRQFPCNZWGK
 title: Mill Site
 visibility: hidden
+aliases:
+  - Mill
 ---
 
 **Posted by:** [[id:01M854GJFBAES917146Q2016YD|Othamar]]\
