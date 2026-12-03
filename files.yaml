@@ -77,3 +77,4 @@
 - { blob: "blob:sha256-80fdda4cfbaa272540fb07e17f1dd8e5a587adf9329eab34c161b24b8153f219", name: "cave-beryl-red-photo.jpg", added: "2026-12-03T11:08:41Z", folder: "specimens" }
 - { blob: "blob:sha256-a335a75a4e2fbcebab40aa0675cfe158fd1e921d772bddccf4feec6b6c589d30", name: "cave-beryl-red-credit.txt", added: "2026-12-03T11:08:41Z", folder: "specimens" }
 - { blob: "blob:sha256-82a32bb7349a984608f2192c947f636a54c5cc7ef4e5f5225381075058139e8c", name: "cave-beryl-red-backdrop.png", added: "2026-12-03T11:08:42Z", folder: "specimens" }
+- { blob: "blob:sha256-377d0e4be1e53ed69a8c426d78d75d635f41293af755d2a0882d01e5771690a2", name: "cave-wulfenite-red-cloud-photo.jpg", added: "2026-12-03T11:08:43Z", folder: "specimens" }
