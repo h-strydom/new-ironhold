@@ -3,6 +3,10 @@ id: 01M851B2014FEX211XQ40XWTDJ
 title: PCs
 visibility: hidden
 order: 50
+aliases:
+  - Party
+  - Player characters
+  - The party
 ---
 
 :::::table{columns}
