@@ -95,3 +95,4 @@
 - { blob: "blob:sha256-c501fb49856c3a40b9864cd267ffc87631b13a78d940c0d8f479a9b34ca39ab3", name: "calcena-mushroom-photo.webp", added: "2026-12-03T11:14:00Z", folder: "specimens" }
 - { blob: "blob:sha256-b88eedc64495c47da49f08526f20248b0db33cd3deded292d71794def84f89b6", name: "calcena-mushroom-credit.txt", added: "2026-12-03T11:14:01Z", folder: "specimens" }
 - { blob: "blob:sha256-92c3dd543eb5607c6a3e0465200597531df46c6b99c4abcf8b9be00e00a331a7", name: "calcena-mushroom-backdrop.png", added: "2026-12-03T11:14:02Z", folder: "specimens" }
+- { blob: "blob:sha256-6230706c11bdf5b134b0cd2036ecd29766f19564cffbebda02a89f562488addc", name: "adgana-photo.webp", added: "2026-12-03T11:14:04Z", folder: "specimens" }
