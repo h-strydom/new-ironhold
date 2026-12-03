@@ -86,3 +86,4 @@
 - { blob: "blob:sha256-86caac7324f38ee8b02062519f5aae37518e3e6073a5c20ad9d456331c8c138c", name: "bone-fungus-photo.webp", added: "2026-12-03T11:13:51Z", folder: "specimens" }
 - { blob: "blob:sha256-2e66c7223b61410762b4223d56d9494a636b4aadd5f8d08e21c1fb665cc4f7bd", name: "bone-fungus-credit.txt", added: "2026-12-03T11:13:52Z", folder: "specimens" }
 - { blob: "blob:sha256-f48ee38bea3df4b2fe82256192f82d2cc23a251a14c5c8bfc775d95921cc509f", name: "bone-fungus-backdrop.png", added: "2026-12-03T11:13:53Z", folder: "specimens" }
+- { blob: "blob:sha256-9b8a6cadbf158612bd4ecf06f00490a7e9702cf35c582f61020b356b675dbc3f", name: "brandac-photo.webp", added: "2026-12-03T11:13:54Z", folder: "specimens" }
