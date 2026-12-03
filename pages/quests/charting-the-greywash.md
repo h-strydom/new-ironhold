@@ -3,9 +3,6 @@ id: 01M857RB2K3WKXMYXD3VCCPRBD
 title: Charting the Greywash
 visibility: public
 order: 20
-aliases:
-  - Greywash
-  - The Greywash
 ---
 
 **Posted by:** [[Pioneers]]\
