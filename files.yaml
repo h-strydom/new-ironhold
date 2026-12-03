@@ -75,3 +75,4 @@
 - { blob: "blob:sha256-80bc8dbaef359832fa3fcb377f33cf55be5bb41e8f10d43e7c7fc18b059c47d9", name: "cave-goshenite-xuebaoding-credit.txt", added: "2026-12-03T11:08:39Z", folder: "specimens" }
 - { blob: "blob:sha256-4578e65821f1bddf097e558ea11b62c0a34a70f36c5da594d7434c5eeedf17d8", name: "cave-goshenite-xuebaoding-backdrop.png", added: "2026-12-03T11:08:39Z", folder: "specimens" }
 - { blob: "blob:sha256-80fdda4cfbaa272540fb07e17f1dd8e5a587adf9329eab34c161b24b8153f219", name: "cave-beryl-red-photo.jpg", added: "2026-12-03T11:08:41Z", folder: "specimens" }
+- { blob: "blob:sha256-a335a75a4e2fbcebab40aa0675cfe158fd1e921d772bddccf4feec6b6c589d30", name: "cave-beryl-red-credit.txt", added: "2026-12-03T11:08:41Z", folder: "specimens" }
