@@ -2,6 +2,12 @@
 id: 01M87BN1EAK4MEP11PJAS58XQ7
 title: Goblins
 visibility: hidden
+aliases:
+  - Goblin
+  - Goblin band
+  - Steve
+  - Steven
+  - Stephan
 ---
 
 A goblin band that held ground further west until the gnolls arrived. Losing that fight, they've been pushed east, off their own territory and onto the herb clearing at [[Bittering Hollow]] - which is why a band is camped there right now, fouling the stand Threnval wants cleared.
