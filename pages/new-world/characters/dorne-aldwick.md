@@ -3,6 +3,8 @@ id: 01M850ZQ95P5Y9K4CFG61Q3G6H
 title: Dorne Aldwick
 visibility: public
 order: 40
+aliases:
+  - Dorne
 ---
 
 Dorne Aldwick runs [[The Last Berth]] with [[Liora Aldwick]] and has never been heard speaking.
