@@ -3,6 +3,9 @@ id: 01M850W7K7PAFWPA41H4C54XHZ
 title: Garrick Thane
 visibility: public
 order: 50
+aliases:
+  - Garrick
+  - Thane
 ---
 
 Garrick Thane speaks for [[id:01M854GJFBAES917146Q2016YD|Othamar]] in [[New Ironhold]]. He is a tradesman who became a company man, and has never quite stopped being the first thing.
