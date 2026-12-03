@@ -2,9 +2,6 @@
 id: 01M857H9HGGRSG10E10MHTK4KP
 title: Bittering Hollow
 visibility: hidden
-aliases:
-  - Goblin quest
-  - The hollow
 ---
 
 **Posted by:** [[id:01M854JEW07BXK36ETZRPMBTCF|Threnval]]\
