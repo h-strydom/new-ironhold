@@ -2,6 +2,9 @@
 id: 01M87BNEWPVEC1R44A05XC8CKA
 title: Gnolls
 visibility: hidden
+aliases:
+  - Gnoll
+  - Gnoll warband
 ---
 
 Recent arrivals, further west than the goblins and pushing east. A raid drove them out of their previous settlement, and that's the reason they're here at all - not a long-standing claim on this ground, just the nearest place left to go once their last one was taken from them.
