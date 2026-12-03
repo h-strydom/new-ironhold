@@ -3,6 +3,12 @@ id: 01M8517AQWCS57W5JF83T91RVH
 title: Corin Bregard
 visibility: public
 order: 30
+aliases:
+  - Corin
+  - Bregard
+  - Guildmaster
+  - Guildmaster Bregard
+  - Guildmaster Corin Bregard
 ---
 
 Guildmaster of [[Quests]] in [[New Ironhold]]. He keeps the board in the [[Pioneers|Pioneers']] tent and speaks for them in town, which makes him the nearest thing New Ironhold has to a government official.
