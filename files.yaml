@@ -72,3 +72,4 @@
 - { blob: "blob:sha256-3008f8f1f8775f97ec1bbd016fc85b4759dc6b4918c05bc4d7be473c72b89029", name: "cave-aquamarine-on-muscovite-credit.txt", added: "2026-12-03T11:08:36Z", folder: "specimens" }
 - { blob: "blob:sha256-ebda7d0c27a1a0f8206301c4b2099044fa61fe7dd897eef4bcf564dce442801d", name: "cave-aquamarine-on-muscovite-backdrop.png", added: "2026-12-03T11:08:37Z", folder: "specimens" }
 - { blob: "blob:sha256-eec5205333345a94d5403e9ff04072812cc8e6d7f21242b26b238e8cb1f7d665", name: "cave-goshenite-xuebaoding-photo.jpg", added: "2026-12-03T11:08:38Z", folder: "specimens" }
+- { blob: "blob:sha256-80bc8dbaef359832fa3fcb377f33cf55be5bb41e8f10d43e7c7fc18b059c47d9", name: "cave-goshenite-xuebaoding-credit.txt", added: "2026-12-03T11:08:39Z", folder: "specimens" }
