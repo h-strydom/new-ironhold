@@ -100,3 +100,4 @@
 - { blob: "blob:sha256-4ec26624f1c275d79ce72ee62ae51b5dff3d57ff8f78b563a44b181ba29d730a", name: "adgana-backdrop.png", added: "2026-12-03T11:14:06Z", folder: "specimens" }
 - { blob: "blob:sha256-ce79b30e47c4b90e485d91b175cf2a2697572a770890f3c036bc496623f4346b", name: "amrans-photo.webp", added: "2026-12-03T11:14:08Z", folder: "specimens" }
 - { blob: "blob:sha256-34d0e0ab60a75cb971307a75135213596e46c2ffea2ea5004130f7d1607ef4ad", name: "amrans-credit.txt", added: "2026-12-03T11:14:08Z", folder: "specimens" }
+- { blob: "blob:sha256-a68d9c4f2759981366ce42722b3747cb22460fb19db5b4130741f3c777231d9d", name: "amrans-backdrop.png", added: "2026-12-03T11:14:10Z", folder: "specimens" }
