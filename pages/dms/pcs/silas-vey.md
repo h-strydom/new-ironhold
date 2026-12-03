@@ -5,4 +5,6 @@ visibility: hidden
 aliases:
   - Silas
   - Vey
+  - Francois Viviers
+  - Francois
 ---
