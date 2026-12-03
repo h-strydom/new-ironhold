@@ -68,3 +68,4 @@
 - { blob: "blob:sha256-0911beb73173a9b072a07b3d67afb21056a712c9c029e1370170c468568e5da9", name: "forest-laccaria-amethystina-n1-photo.jpg", added: "2026-11-29T16:00:39Z", folder: "specimens" }
 - { blob: "blob:sha256-1e2d3f0f157a70aa3c4e5e0632847df22fe76e7cd51a0631de6437bc9c29d124", name: "forest-laccaria-amethystina-1-backdrop.png", added: "2026-11-29T16:00:40Z", folder: "specimens", was: ["forest-laccaria-amethystina-1-plate.png"] }
 - { blob: "blob:sha256-cbee99cb38c87a0ae342d44a00c076bf1a33a9f378d8ba4aab10154adcbfb237", name: "forest-laccaria-amethystina-1-photo.jpg", added: "2026-11-29T16:00:41Z", folder: "specimens" }
+- { blob: "blob:sha256-95d0a49ec526123d8d3e5776ffa313b0cd8b8f2d6f9131455d9f63e8e128bd19", name: "cave-aquamarine-on-muscovite-photo.jpg", added: "2026-12-03T11:08:35Z", folder: "specimens" }
