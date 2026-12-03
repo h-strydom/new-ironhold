@@ -89,3 +89,4 @@
 - { blob: "blob:sha256-9b8a6cadbf158612bd4ecf06f00490a7e9702cf35c582f61020b356b675dbc3f", name: "brandac-photo.webp", added: "2026-12-03T11:13:54Z", folder: "specimens" }
 - { blob: "blob:sha256-61b855b85bea86c8174d3cceef4b878f81e7e58bffab72217b78f461d0ad04f1", name: "brandac-credit.txt", added: "2026-12-03T11:13:55Z", folder: "specimens" }
 - { blob: "blob:sha256-7c1c1f1559f1a0851bc9e94e9ea50e8fcf98fd1d6f11bae07666037bb88b00e3", name: "brandac-backdrop.png", added: "2026-12-03T11:13:56Z", folder: "specimens" }
+- { blob: "blob:sha256-a0580b3ed490d7cf0884ede2a0afcb538436cd767bd1f63ca273283680908485", name: "brelidar-photo.webp", added: "2026-12-03T11:13:57Z", folder: "specimens" }
