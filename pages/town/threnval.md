@@ -2,10 +2,6 @@
 id: 01M853PNXA5SSZYJGG97FCH17Q
 title: Threnval
 visibility: public
-aliases:
-  - Rations
-  - Mana-hardtack
-  - Hardtack
 ---
 
 Threnval sells rations and potions. Rations are the one thing no expedition leaves town without.
