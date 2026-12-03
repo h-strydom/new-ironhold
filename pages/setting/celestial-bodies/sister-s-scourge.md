@@ -2,11 +2,6 @@
 id: 01M8551ZEYXH3X12AM2H54HW3A
 title: Sister's Scourge
 visibility: public
-aliases:
-  - Bloody Veil
-  - The Bloody Veil
-  - Unspoken Rule
-  - Preparation Week
 ---
 
 Once a year, on Undecima 33rd, [[Umbriel]] and [[Valora]] reach full phase on the same night, and the year turns two days later. Its other name is the Bloody Veil.
