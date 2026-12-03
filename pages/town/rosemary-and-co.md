@@ -2,6 +2,10 @@
 id: 01M850T2JEBXAJ7T87KEHYB3AH
 title: Rosemary and Co.
 visibility: public
+aliases:
+  - Rosemary & Co.
+  - Rosemary's
+  - General store
 ---
 
 The general store, near the Pioneers' tent. Run by [[Rosemary]].
