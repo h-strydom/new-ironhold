@@ -3,6 +3,9 @@ id: 01M854Y47CRZ12C79G91Z9E86A
 title: Currency
 visibility: public
 order: 20
+aliases:
+  - Gilda
+  - ₲
 ---
 
 Gold means very little on this continent. There is nobody out here to spend it on, and nothing it buys that matters more than staying alive.
