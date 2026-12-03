@@ -3,6 +3,9 @@ id: 01M854T15B6D93A9BJ5YRJ4BAP
 title: Ashvale
 visibility: public
 order: 10
+aliases:
+  - Treaty of Ashvale
+  - Umbriel's kiss
 ---
 
 A forest, not a city, and as far as anyone on the mainland knows, the only place certain reagents and magical components exist at all. Nobody has managed to transplant, farm or counterfeit what comes out of it.
