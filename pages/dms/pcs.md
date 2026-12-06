@@ -35,7 +35,7 @@ DeVilliers Meiring
 :::
 
 :::cell
-[[Bhelmus Goldbech]]
+[[Bhelmus Goldbelch]]
 :::
 
 :::cell
