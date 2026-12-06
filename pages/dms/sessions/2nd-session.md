@@ -15,7 +15,7 @@ aliases:
 **Players:** [[Henry von Arnim]], [[Eldrin]], [[Anthea]], [[Kai Jiang]], [[Voidshot Prime]]
 
 :::info
-[[Bhelmus Goldbech]] was to drunk to go on the quest and was dragged back to [[The Last Berth]].
+[[Bhelmus Goldbelch]] was to drunk to go on the quest and was dragged back to [[The Last Berth]].
 :::
 
 It took the players 5 days to get to the clearing where the goblins were. They ended up with a semi-truce. Fought off the gnolls and headed back to [[New Ironhold]]. The trip back took 6 days.

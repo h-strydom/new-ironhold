@@ -12,7 +12,7 @@ aliases:
 
 **21 to 22 Secunda 42 ATA (2)**
 
-**Players:** [[Bhelmus Goldbech]], [[Henry von Arnim]], [[Eldrin]], [[Anthea]], [[Kai Jiang]], [[Voidshot Prime]]
+**Players:** [[Bhelmus Goldbelch]], [[Henry von Arnim]], [[Eldrin]], [[Anthea]], [[Kai Jiang]], [[Voidshot Prime]]
 
 They arrived in [[New Ironhold]]. [[Henry von Arnim]] is clueless resulting in him rubbing most of the NPCs the wrong way. Bhelmus is a drunkard who has become fast friends with [[Dorne Aldwick]]
 
