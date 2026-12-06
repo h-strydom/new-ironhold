@@ -34,7 +34,14 @@ Free, and not counted against your budget:
 - A summer clothing set
 - Basic camping gear: bedroll, tinderbox, rope, waterskin, mess kit
 
-On top of that you have **150 GP-equivalent**, what your character earned adventuring alone before signing the expedition contract. Spend it on anything in the equipment chapter. If you want a heavy crossbow that no class list includes, buy one.
+On top of that you have a budget, what your character earned adventuring alone before signing the expedition contract. It depends on the level you start at:
+
+- Level 3 to 4: **150 GP-equivalent**
+- Level 5 to 10: **500 GP-equivalent**
+- Level 11 to 16: **5,000 GP-equivalent**
+- Level 17 to 20: **20,000 GP-equivalent**
+
+Spend it on anything in the equipment chapter. If you want a heavy crossbow that no class list includes, buy one.
 
 ## Landing stipend
 
