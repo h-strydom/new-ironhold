@@ -4,7 +4,7 @@ title: Specimen finds
 visibility: hidden
 ---
 
-DM only. Each find is a real object with a real property. The handout shows the plate and nothing else; what it is good for is hers to work out, by testing, asking around or bringing it to the right person. Every use below is grounded in what the thing actually does, so a sharp player can reason her way there without you having to confirm it.
+DM only, never shown to players. Each find is a real object with a real property. The handout shows the plate and nothing else; what it is good for is hers to work out, by testing, asking around or bringing it to the right person. Every use below is grounded in what the thing actually does, so a sharp player can reason her way there without you having to confirm it.
 
 Plates: Hazelnuts and Lattice stinkhorn are in Files, specimens: [forest-hazelnuts-backdrop.png](blob:sha256-b97c6729f8dc4b3b7e0e0bf3876093d36ca9f7059355ae9c2e0a95d04c660299) and [forest-hazelnuts-plain.png](blob:sha256-713ea003887ed730e764856ba68d13c7c0c64cddcebd93305f9ddf0724a36318), [forest-lattice-stinkhorn-backdrop.png](blob:sha256-995414e5f92fd90ef748e5a3cdd00de43cc9b3dd0f88ed0129ecdda57a99eda6) and [forest-lattice-stinkhorn-plain.png](blob:sha256-4c13fb7d85b9c970d68080c5b37502f6ab1e485b1f45bbc6606b7fcbab529514). The other engraved plates lived on the NAS in `_outbox/specimen-finds-engraved/` and were removed in the 2026-11-29 cleanup (still in the NAS recycle bin, `#recycle/specimens-cleanup-2026-11-29/`).
 
