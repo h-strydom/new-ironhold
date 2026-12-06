@@ -28,7 +28,7 @@ Abridged stat blocks for the creatures the party is likely to fight. **To hit** 
 | Creature | CR | Size | AC | HP | Speed | To hit | Damage | Save | Notes |
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
 | Hatchling | 0 | Small 1×1 | 12 | 1 | 20 ft., swim 30 ft. | +4 | 2 piercing, no roll | +1, Int −4, Cha −3 | Dies to any damage. Hold Breath. Run five as one group on one initiative. |
-| Crocodile | 1/2 | Large 2×2 | 12 | 13 | 20 ft., swim 30 ft. | +4 | Bite 1d8+2 piercing, Grappled (escape DC 12) | +0, Str +2, Con +3, Int −4, Cha −3 | Hold Breath (1 hour). |
+| Crocodile | 1/2 | Large 2×2 | 12 | 13 | 20 ft., swim 30 ft. | +4 | Bite 1d8+2 piercing; Medium or smaller is Grappled and Restrained | +0, Str +2, Con +3, Int −4, Cha −3 | Hold Breath (1 hour). |
 | Mother croc | 4 | Huge 3×3 | 14 | 85 | 30 ft., swim 50 ft. | +7 | Bite 2d10+4 piercing, Grappled (escape DC 15); then Tail 2d8+4 bludgeoning at someone else, Prone | +3, Int −4 | While she grapples someone she can't bite another. Hold Breath (1 hour). Hatchlings within 30 ft. of her have advantage on attacks. |
 
 **The nesting ground.** The same shape as the spiders: a bank thick with hatchlings, a few grown crocodiles in the water, and the mother. She grabs one person and pulls them under while the hatchlings swarm whoever comes to help.
@@ -41,8 +41,8 @@ Abridged stat blocks for the creatures the party is likely to fight. **To hit** 
 | Goblin warrior or archer | 1/4 | Small 1×1 | 15 | 10 | 30 ft. | +4 | Scimitar or shortbow 1d6+2, +1d4 with advantage | +0, Dex +2 | Nimble Escape, darkvision 60 ft. |
 | Goblin boss | 1 | Small 1×1 | 17 | 21 | 30 ft. | +4 | Two attacks: scimitar or shortbow 1d6+2, +1d4 with advantage | +0, Dex +2 | Nimble Escape. Redirect Attack (reaction): swaps places with a goblin, which takes the hit. Darkvision 60 ft. |
 | Hobgoblin warrior | 1/2 | Medium 1×1 | 18 | 11 | 30 ft. | +3 | Longsword 2d10+1 slashing, or longbow 1d8+1 + 3d4 poison | +0 | Pack Tactics, darkvision 60 ft. |
-| Hobgoblin captain | 3 | Medium 1×1 | 17 | 58 | 30 ft. | +4 | Two attacks: greatsword 2d6+2 + 1d6 poison, or longbow 1d8+2 + 2d4 poison | +2, Wis +0 | Aura of Authority: allies within 10 ft. have advantage on attacks and saves against Charmed and Frightened. Darkvision 60 ft. |
-| Bugbear | 1 | Medium 1×1 | 14 | 33 | 30 ft. | +4 | Grab 2d6+2 bludgeoning and Grappled, or light hammer 3d4+2 | +0, Str +2, Dex +2 | Abduct: moves at full speed while dragging a grappled creature. 10 ft. reach with Grab. Darkvision 60 ft. |
+| Hobgoblin captain | 3 | Medium 1×1 | 17 | 58 | 30 ft. | +4 | Two attacks: greatsword 2d6+2 + 1d6 poison, or longbow 1d8+2 + 2d4 poison | +2, Wis +0 | Aura of Authority: it and allies close to it have advantage on attack rolls and saving throws while it isn't Incapacitated. Darkvision 60 ft. |
+| Bugbear | 1 | Medium 1×1 | 14 | 33 | 30 ft. | +4 | Grab 2d6+2 bludgeoning and Grappled, or light hammer 3d4+2 | +0, Str +2, Dex +2 | Grab grapples a Medium or smaller target. Abduct: moves a grappled creature at no extra movement cost. Darkvision 60 ft. |
 
 ## Gnolls
 
@@ -50,6 +50,6 @@ Abridged stat blocks for the creatures the party is likely to fight. **To hit** 
 |:-|:-|:-|:-|:-|:-|:-|:-|:-|:-|
 | Gnoll | 1/2 | Medium 1×1 | 15 | 27 | 30 ft. | +4 | Rend 1d6+2 piercing, or bone bow +3, 1d10+1 | +0, Str +2, Int −2, Cha −2 | Darkvision 60 ft. |
 | Dire wolf | 1 | Large 2×2 | 14 | 22 | 50 ft. | +5 | Bite 1d10+3 piercing; a Large or smaller target is knocked Prone | +2, Int −4, Cha −2 | Pack Tactics, darkvision 60 ft. |
-| Troll | 5 | Large 2×2 | 15 | 94 | 30 ft. | +7 | Three Rends, each 2d6+4 slashing | +0, Str +4, Con +5, Int −2, Cha −2 | Regeneration 15 HP a turn unless it took acid or fire damage. Loathsome Limbs: 15+ slashing in one hit cuts off a limb that fights on as a Troll Limb (AC 13, 14 HP, +6, 2d4+4). Darkvision 60 ft. |
+| Troll | 5 | Large 2×2 | 15 | 94 | 30 ft. | +7 | Three Rends, each 2d6+4 slashing | +0, Str +4, Con +5, Int −2, Cha −2 | Regeneration at the start of each turn while it has at least 1 HP. Loathsome Limbs: if it ends a turn Bloodied after taking 15+ slashing that turn, a limb falls off and fights on as a Troll Limb (AC 13, 14 HP, +6, 2d4+4). Darkvision 60 ft. |
 
 A troll comes with the gnolls only as a set piece, as the Gnolls page says. At CR 5 it is a deadly fight for a level 3 party on its own.
