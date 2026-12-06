@@ -7,7 +7,7 @@ aliases:
   - Kaylee
 ---
 
-**Druid (Circle of the Shepherd) 3** · Elf · Acolyte · Faith: Mielikki
+**Druid (Circle of the Shepherd) 3** · Elf · Acolyte · Lawful Good · Faith: Mielikki
 
 Transcribed from D&D Beyond on 2026-12-06. The sheet there is the live one.
 
