@@ -9,7 +9,7 @@ aliases:
   - Francois
 ---
 
-**Fighter (Champion) 3** · Human · Knight · Organisation: Von Arnim
+**Fighter (Champion) 3** · Human · Knight · Chaotic Good · Organisation: Von Arnim
 
 Transcribed from D&D Beyond on 2026-12-06. The sheet there is the live one.
 
