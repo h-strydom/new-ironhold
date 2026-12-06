@@ -12,7 +12,7 @@ aliases:
 
 **Wizard (Evoker) 3** · Dwarf · Sage · Chaotic Good
 
-Transcribed from D&D Beyond on 2026-12-06, where he is spelled Bhelmus Goldbelch. The sheet there is the live one.
+Transcribed from D&D Beyond on 2026-12-06. The sheet there is the live one.
 
 ## Stats
 
