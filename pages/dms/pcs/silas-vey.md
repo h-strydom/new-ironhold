@@ -65,7 +65,7 @@ Silas joined the thirteenth expedition to New Ironhold because an emerging settl
 
 The presence could be called "the Listener Beneath the Page", but its true identity, the meaning of Silas's lost memory and the significance of his dreams belong to the DM. The memory loss is narrative only, with no mechanical penalty.
 
-## Open questions from the player
+## DM decisions
 
-- Does the 500 GP message supersede the 150 GP rules? His sheet carries the 150 GP loadout, with a 350 GP upgrade list (backup wand, two more healing potions, climber's kit, cartographer's tools, fine clothes, disguise kit, magnifying glass, antitoxin, extra incense) only if 500 GP is confirmed.
-- Approval asked for the Great Old One subclass, Merchant background, campaign array, the lost-voice pact price and the dream and patron hooks.
+- **Starting gold:** 150 GP, as Character Creation sets out. His 150 GP loadout stands; the 500 GP upgrade list does not apply.
+- **Approved:** the Great Old One subclass, the Merchant background, the campaign array, the lost voice as the price of his pact, and the dream and patron hooks.
