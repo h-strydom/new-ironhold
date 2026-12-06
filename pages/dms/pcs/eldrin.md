@@ -9,7 +9,7 @@ aliases:
   - Jeandre
 ---
 
-**Cleric (Life Domain) 3** · Elf · Sage · Faith: Labelas Enoreth
+**Cleric (Life Domain) 3** · Elf · Sage · Lawful Neutral · Faith: Labelas Enoreth
 
 Transcribed from D&D Beyond on 2026-12-06. The sheet there is the live one.
 
