@@ -9,8 +9,6 @@ aliases:
   - The party
 ---
 
-page: PCs (dms/pcs)  draft: aliases  hash: 7301caed70edbb47c7c3dbd9acd02607a4531ff0
-
 :::::table{columns}
 ::::row
 :::cell{header}
