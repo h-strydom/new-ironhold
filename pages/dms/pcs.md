@@ -176,6 +176,24 @@ Cleric
 
 ::::row
 :::cell
+Simon Swart
+:::
+
+:::cell
+[[Piccolo]]
+:::
+
+:::cell
+Gnome
+:::
+
+:::cell
+Barbarian
+:::
+::::
+
+::::row
+:::cell
 Tobias Bester
 :::
 
