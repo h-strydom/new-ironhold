@@ -5,7 +5,7 @@ visibility: hidden
 ---
 
 **Posted by:** [[id:01M854JEW07BXK36ETZRPMBTCF|Threnval]]\
-**Status:** Open
+**Status:** Closed
 
 > NOTICE: BITTERING HOLLOW
 >
