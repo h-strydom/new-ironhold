@@ -33,4 +33,4 @@ Transcribed from D&D Beyond on 2026-12-06. The sheet there is the live one.
 - **Cantrips:** Mage Hand, Shape Water, True Strike, Fire Bolt and Shocking Grasp (Magic Initiate)
 - **1st level:** Burning Hands, Charm Person, Grease, Identify, Shield, Tenser's Floating Disk, Thunderwave, Unseen Servant, Mage Armor (Magic Initiate, 1 per Long Rest)
 - **2nd level:** Darkness
-- **Gear:** Daggers, quarterstaffs, spellbook, calligrapher's supplies, 2,500 gp
+- **Gear:** Daggers, quarterstaffs, spellbook, calligrapher's supplies, 2,500₲
