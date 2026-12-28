@@ -4,7 +4,7 @@ title: Goblins
 visibility: hidden
 ---
 
-Since the [[2nd Session]], two of the band, Steven and Stephan, and their hobgoblin Steve live and work in [[New Ironhold]]. What follows is how the band stood before that.
+Since the [[2nd Session]], two of the band, Steven and Stephan, and their hobgoblin Steve live and work in [[New Ironhold]].
 
 A goblin band that held ground further west until the gnolls arrived. Losing that fight, they've been pushed east, off their own territory and onto the herb clearing at [[Bittering Hollow]] - which is why a band is camped there right now, fouling the stand Threnval wants cleared.
 
