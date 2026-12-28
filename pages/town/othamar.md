@@ -7,7 +7,7 @@ aliases:
   - The yard
 ---
 
-[[Organisations|Othamar's]] yard sells weapons and tools, limited to what its engineers have finished. [[Garrick Thane]] is usually found there and haggles over nothing but the work.
+[[id:01M854GJFBAES917146Q2016YD|Othamar's]] yard sells weapons and tools, limited to what its engineers have finished. [[Garrick Thane]] is usually found there and haggles over nothing but the work.
 
 Every weapon here carries a permanent **-1 to attack rolls**. The smith in [[New Ironhold]] has stood idle since the mine was infested, and there is no metal stock to forge a proper edge or mend a bent one. What the yard sells came off the last ship or was scavenged and reworked.
 

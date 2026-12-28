@@ -12,5 +12,5 @@ With the goblins cleared out, the stand's finally fit to work again, and [[id:01
 **What you get:** 50₲ a day, plus a health potion for every five days (one week) worked - [[id:01M854JEW07BXK36ETZRPMBTCF|Threnval]] pays partly in what you're gathering, not just in coin.
 
 :::secret
-Clearing ruined by the Gnolls and
+Clearing ruined by the Gnolls and Goblins. The party saved three goblins and took them back to [[New Ironhold]].
 :::

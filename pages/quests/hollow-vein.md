@@ -14,6 +14,6 @@ order: 30
 >
 > Clear the tunnel and confirm it's safe to work, end to end.
 >
-> Half a day out, marked on the map at the tent. No escort,
+> Half a day out, marked on the map at the tent. No escort, and bring your own light.
 
 **Reward:** 15,000₲
