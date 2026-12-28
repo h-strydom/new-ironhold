@@ -16,6 +16,6 @@ The plot came with a condition written into it: adventurers are housed free upst
 
 ## Food and drink
 
-The water ration and the expedition meal cost nothing and taste like it. Everything else costs, and The Last Berth is the only place inside the palisade serving anything a person would choose to eat.
+The expedition meal and the Ironhold Pale Ale cost nothing and taste like it. Water is free to anyone who walks to the well, and costs money at the table. So does everything else, and The Last Berth is the only place inside the palisade serving anything a person would choose to eat.
 
 ![last_berth_menu](blob:sha256-69a92c6f3a4f746d3da51842e8d28e77d0e9dc25ec5a17e8b2f24e22bb67e6ce)
