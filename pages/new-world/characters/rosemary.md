@@ -5,7 +5,7 @@ visibility: public
 order: 70
 ---
 
-Rosemary runs [[Rosemary and Co.]], [[New Ironhold|New Ironhold's]] general store, and is the only person in [[New Ironhold]] who gives anything away.
+Rosemary runs [[Rosemary and Co.]], [[New Ironhold|New Ironhold's]] general store, and is one of the few in [[New Ironhold]] who give anything away.
 
 - **Pixie**, five inches tall, slight and quick on her feet.
 - **No wings.** Stumps, scar tissue, flat where they were.
