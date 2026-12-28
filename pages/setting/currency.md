@@ -30,6 +30,6 @@ Work pays on completion, split between the party members however you like, scali
 
 Nothing here is priced the way it would be at home. It is priced by what is scarce.
 
-Food costs more than you think, because there is no farmland yet worth the name. Arrows are cheap, because the wilderness supplies the wood. A smith will mend a cracked breastplate for almost nothing, but a new one costs dearly: the skill to repair is local, and the metal to forge from scratch is not.
+Food costs more than you think, because there is no farmland yet worth the name. Arrows are cheap, because the wilderness supplies the wood. In ordinary times a smith will mend a cracked breastplate for almost nothing, but a new one costs dearly: the skill to repair is local, and the metal to forge from scratch is not.
 
 Haggle. Take hand-me-downs. Trade what you found for what you need. That is how it works out here.
